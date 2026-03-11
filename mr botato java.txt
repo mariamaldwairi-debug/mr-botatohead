@@ -1,0 +1,167 @@
+package com.example.myapplication;
+
+import static java.lang.Integer.parseInt;
+
+import android.annotation.SuppressLint;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.CheckBox;
+import android.widget.Button;
+import android.widget.CompoundButton;
+import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import android.widget.CheckBox;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import java.util.Random;
+
+public class MainActivity extends AppCompatActivity {
+     int num1;
+
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
+        CheckBox ceyes = findViewById(R.id.ch_eyes);
+        CheckBox carms = findViewById(R.id.ch_arms);
+        CheckBox cears = findViewById(R.id.ch_ears);
+        CheckBox ceyebrows = findViewById(R.id.ch_eyebrows);
+        CheckBox cglasses = findViewById(R.id.ch_glasses);
+        CheckBox chat = findViewById(R.id.ch_hat);
+        CheckBox cmouth = findViewById(R.id.ch_mouth);
+        CheckBox cmustache = findViewById(R.id.ch_mustache);
+        CheckBox cnose = findViewById(R.id.ch_nose);
+        CheckBox cshoes = findViewById(R.id.ch_shoes);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+
+        });
+        ceyes.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.eyes);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        carms.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.arms);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cears.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.ears);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        ceyebrows.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.eyebrows);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cglasses.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.glasses);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cmouth.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.mouth);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cnose.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.nose);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cshoes.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.shoes);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        chat.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.hat);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+        cmustache.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+            @Override
+            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+                ImageView img1 = findViewById(R.id.mustache);
+                if(isChecked)
+                    img1.setVisibility(View.VISIBLE);
+                else
+                    img1.setVisibility(View.INVISIBLE);
+
+            }
+        });
+    }
+
+
+
+}
+
